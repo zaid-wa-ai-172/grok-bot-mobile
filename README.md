@@ -1,6 +1,7 @@
-# open_Grok-bot (mobile version)
+# Grok Bot Mobile
 
-The Android app is called Maus Bot. A lightweight Android chat app for Groq and Google Gemini, with a dark Grok-style look. Bring your own free API keys. No server, no account, no analytics. Everything stays on the phone.
+Grok Bot Mobile is an open-source Grok-style AI chat bot for Android. Called Maus Bot, it brings chat, voice input, custom agents, and file support to a lightweight Android app using your own Groq or Google Gemini API key. Looking for a grok bot mobile app, a grok bot for Android, or an open-source Grok bot APK? Download the AI chat bot APK from Releases. The design is inspired by Grok; this project is not affiliated with xAI.
+
 
 It is a native WebView shell (about 550 KB APK) around a single-file web app. It is **not** the OpenMausBot engine; the look is inspired by [OpenMausBot](https://github.com/milind-soni/OpenMausBot).
 
